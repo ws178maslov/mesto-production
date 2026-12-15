@@ -8,8 +8,8 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-CnIkpKcF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BUzg58Qx.css">
+    <script type="module" crossorigin src="./assets/index-D6FHuuAg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BVVUisXG.css">
   </head>
   <body class="page">
     <div class="page__content">
@@ -24,10 +24,15 @@
       </header>
       <main class="content">
         <section class="profile page__section">
-          <button class="profile__image" type="button" aria-label="Обновить аватар" disabled></button>
+          <button class="profile__image" type="button" aria-label="Обновить аватар" disabled>
+            <span class="profile__initial" aria-hidden="true"></span>
+            <img class="profile__avatar" alt="" hidden />
+          </button>
           <div class="profile__info">
-            <h1 class="profile__title"></h1>
-            <button class="profile__edit-button" type="button" aria-label="Редактировать профиль" disabled></button>
+            <div class="profile__heading">
+              <h1 class="profile__title"></h1>
+              <button class="profile__edit-button" type="button" aria-label="Редактировать профиль" disabled></button>
+            </div>
             <p class="profile__description"></p>
           </div>
           <button class="profile__add-button" type="button" aria-label="Новое место" disabled></button>
@@ -196,7 +201,10 @@
 
     <template id="card-template">
       <li class="places__item card">
-        <img class="card__image" alt="" />
+        <div class="card__media">
+          <img class="card__image" alt="" hidden />
+          <p class="card__image-placeholder">Загрузка фото…</p>
+        </div>
         <div class="card__control">
           <button type="button" class="card__control-button card__control-button_type_delete" aria-label="Удалить карточку"></button>
         </div>
